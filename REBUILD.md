@@ -7,6 +7,27 @@ possible, completely everything, no matter how far the story goes. The
 confession (Ch30 closer, author's order) is CONSERVED — re-homed where
 the true story earns it.
 
+
+## Record reconciliation summary — 1 December 2026
+
+The author approved a **concise public summary only**, not publication of the additional detailed editorial spine notes. Those notes remain on Drive; no source reading or chapter acceptance is implied by this documentation update.
+
+- The compared Drive HISTORY ends at §225 and is an exact byte prefix of this repository’s HISTORY through §228. The three additional sections are dated shipment/repair receipts, not new present-day instructions. Do not erase their historical “local-only” wording.
+- Drive HISTORY was reconciled on 2026-12-01 by creating a hash-verified HISTORY.md through §228 (Drive ID `1LijPYKMugyDqvNlHwmd5HC4xnkv06RSf`). The prior through-§225 file remains preserved as HISTORY-through-225-before-reconciliation-2026-12-01.md under its original ID; old links still open that historical file. No file was deleted or trashed, and no permissions were changed.
+- The fuller Drive REBUILD adds recorded progress rows for chapters 11–14 (HISTORY §§202–205) and 28 spine entries spanning chapters 11–30. Only that coverage and its references are summarized here; the detailed additions are not copied.
+- The inherited progress table and spine below describe an earlier checkpoint (chapters 1–10). They are retained for provenance and must not be read as the full current chapter-file inventory.
+- The audit found 59 same-named chapter files spanning 1–33 on both sides; every file matched by MD5. This is file equality, not proof of complete source coverage or a recovered working workshop.
+
+| Chapter range | Recorded action (not freshly verified here) | Reference | Acceptance |
+|---|---|---|---|
+| 11–14 | Fresh rebuild / verification or repair as individually described in the dated entries; corresponding progress rows exist on Drive | HISTORY §§202–205 | Not inferred |
+| 15–17 | Fresh rebuild work recorded | HISTORY §§206–208 | Not inferred |
+| 18–30 | Read-through and repair recorded; later whole-book passes may supersede the per-chapter receipts | HISTORY §§209–221, 223–225 | Not inferred |
+| 31 | Fresh drafting and repair recorded | HISTORY §222; later passes | Not inferred |
+| 32–33 | Whole-book/deep work, Chapter 33 repair and later selected footer shipment recorded | HISTORY §§223–228 | Not inferred |
+
+**Scope limits:** no raw captions, frames, outside-publisher recaps or detailed additional Drive spine notes are introduced by this change. Existing history and chapter files are unchanged. The repository remains a partial-workshop recovery; no clean whole-workshop validation is claimed. Current Drive IDs belong in a dated inventory; older IDs embedded below remain historical provenance.
+
 ## Method (decided, not proposed)
 
 Per chapter, in order, one (or one part) at a time:

@@ -1,4 +1,4 @@
-> **Partial Drive update — please read first.** The current rebuilt draft chapters 1–11 (two parts each), `REBUILD.md`, `HISTORY.md`, `OPEN.md`, and `foundation/BUTTERFLY.md` were retrieved from Drive. Drafts are not marked accepted. [Historical project files and earlier drafts](archive/README.md) are preserved separately and are not the current rebuild. Other root files may describe superseded states. Earlier drafts of Chapters 20–23 were recovered from a November 18 snapshot; Chapters 25–28 have not been located. No complete current workshop has been verified.
+> **Current file-coverage check — 1 December 2026.** The public `chapters/` directory contains 59 Markdown chapter files spanning chapter numbers 1–33, including mixed whole/split chapters and Chapter 33 Part 1. All 59 match the MD5 reported for their same-named loose Drive counterparts in the audit. Chapters 25–28 are present. File equality is not chapter acceptance or proof of a complete current workshop. Root `HISTORY.md` includes records through §228. `REBUILD.md` includes a concise public summary of the fuller Drive record; its detailed additional editorial spine notes are not published. [Historical project files and earlier drafts](archive/README.md) remain reference material, not a continuous accepted story. No complete current workshop or source-fidelity validation has been established.
 
 > **Validation:** The repository is a partial recovery, not a verified working workshop. The inherited `tools/check.py` exits nonzero on this mixed tree (including historical archive files, missing raw/beat files, and an older camera rule); its results must not be interpreted as a clean current-workshop validation.
 
@@ -8,7 +8,7 @@
 
 *Naagin*, season seven (Colors TV, 2025–26), told in prose episode by episode, in the show's own manner, with one person added: Vihaan Suri.
 
-**State on 2026-11-11:** the foundation is built and checked, Sara is complete, the whole season has been read at digest depth, and a caption track is held for every one of the fifty episodes. **All of Episode 1 is written in three chapters** (`chapters/Chapter_01_Who_Is_Coming.md`, `chapters/Chapter_02_The_Year_of_the_Mahakumbh.md`, `chapters/Chapter_03_The_Award_Night.md`) and waits for the author; nothing is accepted. Next is Episode 2. See `STATUS.md`.
+**Historical status on 2026-11-11 (not the current file inventory):** the foundation is built and checked, Sara is complete, the whole season has been read at digest depth, and a caption track is held for every one of the fifty episodes. **All of Episode 1 is written in three chapters** (`chapters/Chapter_01_Who_Is_Coming.md`, `chapters/Chapter_02_The_Year_of_the_Mahakumbh.md`, `chapters/Chapter_03_The_Award_Night.md`) and waits for the author; nothing is accepted. Next is Episode 2. See `STATUS.md`.
 
 ## Read in this order
 
